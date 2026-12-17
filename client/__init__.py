@@ -1,0 +1,1 @@
+"""Douvras NFC Bridge client."""

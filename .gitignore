@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pio/
+.gradle/
+local.properties
+**/build/
+.idea/
+*.apk
+*.aab

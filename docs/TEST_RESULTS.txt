@@ -1,0 +1,21 @@
+test_fault (test_protocol.ProtocolTests.test_fault) ... ok
+test_invalid_counter (test_protocol.ProtocolTests.test_invalid_counter) ... ok
+test_invalid_reserved (test_protocol.ProtocolTests.test_invalid_reserved) ... ok
+test_invalid_size (test_protocol.ProtocolTests.test_invalid_size) ... ok
+test_invalid_state (test_protocol.ProtocolTests.test_invalid_state) ... ok
+test_invalid_version (test_protocol.ProtocolTests.test_invalid_version) ... ok
+test_positive_negative (test_protocol.ProtocolTests.test_positive_negative) ... ok
+test_round_trip (test_protocol.ProtocolTests.test_round_trip) ... ok
+test_wire_vector (test_protocol.ProtocolTests.test_wire_vector) ... ok
+test_wraparound (test_protocol.ProtocolTests.test_wraparound) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
+Snapshot(state=<State.IDLE: 0>, sequence=0)
+Snapshot(state=<State.MARKER: 1>, sequence=1)
+Snapshot(state=<State.MARKER: 1>, sequence=1)
+Snapshot(state=<State.IDLE: 0>, sequence=2)
+Snapshot(state=<State.IDLE: 0>, sequence=2)
+Snapshot(state=<State.FAULT: 2>, sequence=3)
